@@ -1,0 +1,44 @@
+# Workspace metadata
+/.idea/
+/.zcode/
+/.vscode/
+*.iml
+
+# Java and Maven
+**/target/
+*.class
+.flattened-pom.xml
+
+# Node and frontend outputs
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/coverage/
+**/.turbo/
+**/.cache/
+**/.vitepress/cache/
+
+# Logs and temporary files
+**/logs/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local environment and credentials
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+**/certificates/
+
+# Database exports and credential-bearing seed dumps
+/scripts/*.sql
+/ruoyi-office/sql/
